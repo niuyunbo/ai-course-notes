@@ -83,7 +83,7 @@ article hr{border:none; border-top:1px solid var(--line); margin:32px 0}
   padding:18px 22px; margin:0 0 34px; font-size:14.5px;
 }
 .toc p{margin:0 0 8px; font-size:12.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--accent)}
-.toc ol{margin:0; padding-left:1.2em; color:var(--ink-soft)}
+.toc ol{margin:0; padding-left:0; list-style:none; color:var(--ink-soft)}
 .toc li{margin:4px 0}
 .toc a{color:var(--ink-soft)}
 .pager{display:flex; justify-content:space-between; gap:16px; margin-top:56px; padding-top:24px; border-top:1px solid var(--line); font-size:14.5px}
